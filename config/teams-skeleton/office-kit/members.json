@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "form-filler",
+        "phase": 1,
+        "role": "表单填写"
+    },
+    {
+        "expert": "minutes-to-task",
+        "phase": 1,
+        "role": "纪要转任务"
+    },
+    {
+        "expert": "template-builder",
+        "phase": 2,
+        "role": "模板沉淀"
+    },
+    {
+        "expert": "proofreader",
+        "phase": 3,
+        "role": "终校"
+    }
+]

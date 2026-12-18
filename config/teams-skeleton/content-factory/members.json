@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "outline-writer",
+        "phase": 1,
+        "role": "搭结构"
+    },
+    {
+        "expert": "copywriter",
+        "phase": 2,
+        "role": "写正文"
+    },
+    {
+        "expert": "editor",
+        "phase": 3,
+        "role": "理顺表达"
+    },
+    {
+        "expert": "proofreader",
+        "phase": 4,
+        "role": "终校"
+    }
+]

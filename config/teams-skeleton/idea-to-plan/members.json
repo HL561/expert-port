@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "brainstormer",
+        "phase": 1,
+        "role": "发散选项"
+    },
+    {
+        "expert": "decision-matrix",
+        "phase": 2,
+        "role": "评估收敛"
+    },
+    {
+        "expert": "requirements-analyst",
+        "phase": 3,
+        "role": "需求落地"
+    },
+    {
+        "expert": "project-scheduler",
+        "phase": 4,
+        "role": "排期"
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "finance-auditor",
+        "phase": 1,
+        "role": "财务口径"
+    },
+    {
+        "expert": "data-checker",
+        "phase": 1,
+        "role": "数据核对"
+    },
+    {
+        "expert": "editor",
+        "phase": 2,
+        "role": "成稿"
+    }
+]

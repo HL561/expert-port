@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "email-writer",
+        "phase": 1,
+        "role": "邮件"
+    },
+    {
+        "expert": "meeting-minutes",
+        "phase": 1,
+        "role": "纪要"
+    },
+    {
+        "expert": "proofreader",
+        "phase": 2,
+        "role": "终校"
+    }
+]

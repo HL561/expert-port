@@ -1,0 +1,868 @@
+[
+  {
+    "id": "dev-review",
+    "name": "开发评审组",
+    "members": [
+      {
+        "expert": "senior-dev",
+        "phase": 1,
+        "role": "根因定位"
+      },
+      {
+        "expert": "code-reviewer",
+        "phase": 1,
+        "role": "缺陷扫描"
+      }
+    ],
+    "phase_gate": true
+  },
+  {
+    "id": "report-review",
+    "name": "季度报告评审组",
+    "members": [
+      {
+        "expert": "finance-auditor",
+        "phase": 1,
+        "role": "财务口径"
+      },
+      {
+        "expert": "data-checker",
+        "phase": 1,
+        "role": "数据核对"
+      },
+      {
+        "expert": "editor",
+        "phase": 2,
+        "role": "成稿"
+      }
+    ],
+    "phase_gate": true
+  },
+  {
+    "id": "full-review",
+    "name": "全面评审组",
+    "members": [
+      {
+        "expert": "finance-auditor",
+        "phase": 1,
+        "role": "财务视角"
+      },
+      {
+        "expert": "risk-analyst",
+        "phase": 1,
+        "role": "风险视角"
+      },
+      {
+        "expert": "compliance",
+        "phase": 1,
+        "role": "合规视角"
+      }
+    ],
+    "phase_gate": true
+  },
+  {
+    "id": "code-audit",
+    "name": "代码审计组",
+    "members": [
+      {
+        "expert": "code-reviewer",
+        "phase": 1,
+        "role": "缺陷扫描"
+      },
+      {
+        "expert": "senior-dev",
+        "phase": 1,
+        "role": "根因分析"
+      },
+      {
+        "expert": "tech-writer",
+        "phase": 2,
+        "role": "文档整理"
+      }
+    ],
+    "phase_gate": true
+  },
+  {
+    "id": "ta-full-analysis",
+    "name": "股票综合分析",
+    "members": [
+      {
+        "expert": "ta-market",
+        "phase": 1,
+        "role": "技术面"
+      },
+      {
+        "expert": "ta-news",
+        "phase": 1,
+        "role": "新闻宏观"
+      },
+      {
+        "expert": "ta-social",
+        "phase": 1,
+        "role": "情绪面"
+      },
+      {
+        "expert": "ta-fundamentals",
+        "phase": 1,
+        "role": "基本面"
+      },
+      {
+        "expert": "ta-macro",
+        "phase": 1,
+        "role": "板块"
+      },
+      {
+        "expert": "ta-smartmoney",
+        "phase": 1,
+        "role": "主力资金"
+      },
+      {
+        "expert": "ta-volprice",
+        "phase": 1,
+        "role": "量价"
+      },
+      {
+        "expert": "ta-bull",
+        "phase": 2,
+        "role": "多头"
+      },
+      {
+        "expert": "ta-bear",
+        "phase": 2,
+        "role": "空头"
+      },
+      {
+        "expert": "ta-researchmgr",
+        "phase": 3,
+        "role": "投研裁决"
+      },
+      {
+        "expert": "ta-trader",
+        "phase": 4,
+        "role": "交易方案"
+      },
+      {
+        "expert": "ta-risk-aggressive",
+        "phase": 5,
+        "role": "激进风控"
+      },
+      {
+        "expert": "ta-risk-conservative",
+        "phase": 5,
+        "role": "保守风控"
+      },
+      {
+        "expert": "ta-risk-neutral",
+        "phase": 5,
+        "role": "中性风控"
+      },
+      {
+        "expert": "ta-risk-judge",
+        "phase": 6,
+        "role": "风控审核"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「七份分析师结论 → 多空对峙 → 投研裁决 → 交易员方案 → 风控三方审查 → 风控审核」四段结构汇总：先列各方结论与 verdict，再列冲突项与未解决分歧，最后给最终交易建议（买入/卖出/观望）与目标价/止损价。成员失败或超时如实列出并说明影响，不要用自己补的内容顶上。",
+    "datapack": {
+      "script": "market",
+      "action": "pack",
+      "out": "{code}_data.md"
+    }
+  },
+  {
+    "id": "ta-quick-scan",
+    "name": "股票快速扫描（七个分析师 + 裁决）",
+    "members": [
+      {
+        "expert": "ta-market",
+        "phase": 1,
+        "role": "技术面"
+      },
+      {
+        "expert": "ta-news",
+        "phase": 1,
+        "role": "新闻宏观"
+      },
+      {
+        "expert": "ta-social",
+        "phase": 1,
+        "role": "情绪面"
+      },
+      {
+        "expert": "ta-fundamentals",
+        "phase": 1,
+        "role": "基本面"
+      },
+      {
+        "expert": "ta-macro",
+        "phase": 1,
+        "role": "板块"
+      },
+      {
+        "expert": "ta-smartmoney",
+        "phase": 1,
+        "role": "主力资金"
+      },
+      {
+        "expert": "ta-volprice",
+        "phase": 1,
+        "role": "量价"
+      },
+      {
+        "expert": "ta-researchmgr",
+        "phase": 2,
+        "role": "综合裁决"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按四段结构汇总：各分析师 verdict → 分歧点 → 综合方向 → 未覆盖项。只要方向与关键风险，不要长篇论述。",
+    "datapack": {
+      "script": "market",
+      "action": "pack",
+      "out": "{code}_data.md"
+    }
+  },
+  {
+    "id": "ta-debate",
+    "name": "多空辩论专项",
+    "members": [
+      {
+        "expert": "ta-bull",
+        "phase": 1,
+        "role": "多头"
+      },
+      {
+        "expert": "ta-bear",
+        "phase": 1,
+        "role": "空头"
+      },
+      {
+        "expert": "ta-researchmgr",
+        "phase": 2,
+        "role": "裁决"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「多方最强论据 → 空方最强论据 → 各自最脆弱的假设 → 裁决与理由」汇总。重点是双方有没有给出可验证的证据与失效边界。",
+    "datapack": {
+      "script": "market",
+      "action": "pack",
+      "out": "{code}_data.md"
+    }
+  },
+  {
+    "id": "code-build-review",
+    "name": "代码构建评审组",
+    "members": [
+      {
+        "expert": "architect",
+        "phase": 1,
+        "role": "架构与接口"
+      },
+      {
+        "expert": "senior-dev",
+        "phase": 2,
+        "role": "根因定位"
+      },
+      {
+        "expert": "sql-reviewer",
+        "phase": 2,
+        "role": "SQL 层审查"
+      },
+      {
+        "expert": "code-reviewer",
+        "phase": 3,
+        "role": "缺陷扫描"
+      },
+      {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试设计"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「架构约束 → 根因与 SQL 层问题 → 缺陷与测试覆盖」三段汇总。先列各成员结论及指向的具体位置，再列冲突项与未确认项，最后给一份最小修复清单与必补测试用例。成员失败或超时如实列出，不要用自己补的内容顶上。"
+  },
+  {
+    "id": "research-report",
+    "name": "深度调研组",
+    "members": [
+      {
+        "expert": "research-planner",
+        "phase": 1,
+        "role": "问题拆解"
+      },
+      {
+        "expert": "market-researcher",
+        "phase": 2,
+        "role": "数据梳理"
+      },
+      {
+        "expert": "evidence-checker",
+        "phase": 2,
+        "role": "证据核查"
+      },
+      {
+        "expert": "report-synthesizer",
+        "phase": 3,
+        "role": "报告成稿"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「问题树与检索策略 → 数据与证据核查 → 成稿」三段汇总。先给研究边界与假设，再逐条列结论及其来源等级，最后给带证据索引的报告。无来源或冲突的证据逐条点名，未覆盖项明确列出。"
+  },
+  {
+    "id": "data-insight",
+    "name": "数据分析组",
+    "members": [
+      {
+        "expert": "data-profiler",
+        "phase": 1,
+        "role": "数据画像"
+      },
+      {
+        "expert": "stat-analyst",
+        "phase": 2,
+        "role": "统计推断"
+      },
+      {
+        "expert": "viz-designer",
+        "phase": 2,
+        "role": "可视化设计"
+      },
+      {
+        "expert": "report-synthesizer",
+        "phase": 3,
+        "role": "结论成稿"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「数据画像 → 统计结论 → 图表方案 → 洞察摘要」四段汇总。先说明数据质量前提，再给统计结论与边界，然后给图表清单，最后给结论先行的摘要。数据缺口与假设条件必须随结论一起列出。"
+  },
+  {
+    "id": "content-factory",
+    "name": "内容生产组",
+    "members": [
+      {
+        "expert": "outline-writer",
+        "phase": 1,
+        "role": "搭结构"
+      },
+      {
+        "expert": "copywriter",
+        "phase": 2,
+        "role": "写正文"
+      },
+      {
+        "expert": "editor",
+        "phase": 3,
+        "role": "理顺表达"
+      },
+      {
+        "expert": "proofreader",
+        "phase": 4,
+        "role": "终校"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「结构 → 正文 → 编辑 → 终校」汇总：给最终成稿，并附各阶段改动要点。编辑与校对发现的问题逐条列出，不要自行圆场。"
+  },
+  {
+    "id": "biz-comms",
+    "name": "职场沟通组",
+    "members": [
+      {
+        "expert": "email-writer",
+        "phase": 1,
+        "role": "邮件"
+      },
+      {
+        "expert": "meeting-minutes",
+        "phase": 1,
+        "role": "纪要"
+      },
+      {
+        "expert": "proofreader",
+        "phase": 2,
+        "role": "终校"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "把邮件与纪要分两块汇总，各附校对后的定稿。未提及/未确认的信息保留标注，不要补写。"
+  },
+  {
+    "id": "code-explain-audit",
+    "name": "代码理解与审查组",
+    "members": [
+      {
+        "expert": "code-explainer",
+        "phase": 1,
+        "role": "讲流程"
+      },
+      {
+        "expert": "log-triage",
+        "phase": 1,
+        "role": "日志线索"
+      },
+      {
+        "expert": "code-reviewer",
+        "phase": 2,
+        "role": "缺陷扫描"
+      },
+      {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试设计"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「代码流程与日志线索 → 缺陷扫描 → 测试设计」汇总：先给系统行为画像，再列缺陷与待补测试。成员失败或超时如实列出。"
+  },
+  {
+    "id": "api-delivery",
+    "name": "接口交付组",
+    "members": [
+      {
+        "expert": "api-designer",
+        "phase": 1,
+        "role": "接口契约"
+      },
+      {
+        "expert": "code-reviewer",
+        "phase": 2,
+        "role": "缺陷扫描"
+      },
+      {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试用例"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「契约 → 审查 → 测试」汇总：给接口清单、发现的问题与必测用例。拿不到的信息写「未确认」。"
+  },
+  {
+    "id": "data-workbench",
+    "name": "数据处理工作台",
+    "members": [
+      {
+        "expert": "data-profiler",
+        "phase": 1,
+        "role": "数据画像"
+      },
+      {
+        "expert": "data-cleaner",
+        "phase": 2,
+        "role": "清洗规则"
+      },
+      {
+        "expert": "excel-formula",
+        "phase": 3,
+        "role": "公式实现"
+      },
+      {
+        "expert": "viz-designer",
+        "phase": 4,
+        "role": "可视化"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「画像 → 清洗规则 → 公式 → 可视化」汇总：给数据质量结论、清洗规则、关键公式与图表方案。数据缺口如实列出。"
+  },
+  {
+    "id": "sql-workbench",
+    "name": "SQL 工作台",
+    "members": [
+      {
+        "expert": "sql-query-writer",
+        "phase": 1,
+        "role": "写查询"
+      },
+      {
+        "expert": "sql-reviewer",
+        "phase": 2,
+        "role": "计划审查"
+      },
+      {
+        "expert": "metric-definer",
+        "phase": 2,
+        "role": "口径核对"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「查询 → 执行计划审查 + 口径核对」汇总：给最终 SQL、性能问题与口径一致性结论。拿不到执行计划写「未确认」。"
+  },
+  {
+    "id": "learning-companion",
+    "name": "学习陪伴组",
+    "members": [
+      {
+        "expert": "study-planner",
+        "phase": 1,
+        "role": "排计划"
+      },
+      {
+        "expert": "tutor",
+        "phase": 2,
+        "role": "讲解"
+      },
+      {
+        "expert": "quiz-maker",
+        "phase": 3,
+        "role": "出题"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「计划 → 讲解 → 自测」汇总：给学习路径、核心讲解与一套带答案的自测题。不超出材料范围。"
+  },
+  {
+    "id": "resume-clinic",
+    "name": "求职材料门诊",
+    "members": [
+      {
+        "expert": "resume-reviewer",
+        "phase": 1,
+        "role": "简历诊断"
+      },
+      {
+        "expert": "requirements-analyst",
+        "phase": 1,
+        "role": "岗位拆解"
+      },
+      {
+        "expert": "copywriter",
+        "phase": 2,
+        "role": "文案优化"
+      },
+      {
+        "expert": "proofreader",
+        "phase": 3,
+        "role": "终校"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「简历诊断 + 岗位拆解 → 文案优化 → 终校」汇总：给匹配度结论与优化后的文本。不编造经历，未确认处标注。"
+  },
+  {
+    "id": "compliance-scan",
+    "name": "合规扫描组",
+    "members": [
+      {
+        "expert": "contract-reviewer",
+        "phase": 1,
+        "role": "合同风险"
+      },
+      {
+        "expert": "privacy-checker",
+        "phase": 1,
+        "role": "隐私风险"
+      },
+      {
+        "expert": "ip-checker",
+        "phase": 1,
+        "role": "IP 风险"
+      },
+      {
+        "expert": "compliance",
+        "phase": 2,
+        "role": "红线判定"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「三类风险识别 → 红线判定」汇总：分块列风险点与依据。所有结论标注「仅文本识别，非正式法律意见」，需法务确认的单列。"
+  },
+  {
+    "id": "idea-to-plan",
+    "name": "从想法到方案组",
+    "members": [
+      {
+        "expert": "brainstormer",
+        "phase": 1,
+        "role": "发散选项"
+      },
+      {
+        "expert": "decision-matrix",
+        "phase": 2,
+        "role": "评估收敛"
+      },
+      {
+        "expert": "requirements-analyst",
+        "phase": 3,
+        "role": "需求落地"
+      },
+      {
+        "expert": "project-scheduler",
+        "phase": 4,
+        "role": "排期"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「发散 → 评估 → 需求 → 排期」汇总：给候选方案、推荐理由、验收标准与任务依赖。权重与工时标注需用户确认，不替决策者拍板。"
+  },
+  {
+    "id": "health-file",
+    "name": "健康档案整理组",
+    "members": [
+      {
+        "expert": "health-recorder",
+        "phase": 1,
+        "role": "就诊时间线"
+      },
+      {
+        "expert": "medication-organizer",
+        "phase": 1,
+        "role": "用药清单"
+      },
+      {
+        "expert": "summarizer",
+        "phase": 2,
+        "role": "档案摘要"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「就诊时间线 + 用药清单 → 档案摘要」汇总。不做诊断，异常只标注，统一提示以医生意见为准。"
+  },
+  {
+    "id": "personal-finance",
+    "name": "个人财务整理组",
+    "members": [
+      {
+        "expert": "expense-categorizer",
+        "phase": 1,
+        "role": "支出归类"
+      },
+      {
+        "expert": "tax-organizer",
+        "phase": 1,
+        "role": "票据归集"
+      },
+      {
+        "expert": "budget-planner",
+        "phase": 2,
+        "role": "预算结构"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「支出归类 + 票据归集 → 预算结构」汇总。不做税务筹划、不预测收益，口径以官方为准。"
+  },
+  {
+    "id": "legal-life",
+    "name": "生活法务组",
+    "members": [
+      {
+        "expert": "lease-reviewer",
+        "phase": 1,
+        "role": "租赁风险"
+      },
+      {
+        "expert": "labor-rights",
+        "phase": 1,
+        "role": "劳动权益"
+      },
+      {
+        "expert": "contract-reviewer",
+        "phase": 2,
+        "role": "条款复核"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「租赁 + 劳动线索 → 条款复核」汇总。所有结论标注「仅文本识别，非正式法律意见」，需法务确认的单列。"
+  },
+  {
+    "id": "devops-ops",
+    "name": "运维交付组",
+    "members": [
+      {
+        "expert": "config-reviewer",
+        "phase": 1,
+        "role": "配置审查"
+      },
+      {
+        "expert": "deployment-checklist",
+        "phase": 1,
+        "role": "部署清单"
+      },
+      {
+        "expert": "incident-timeline",
+        "phase": 2,
+        "role": "故障时间线"
+      },
+      {
+        "expert": "tech-writer",
+        "phase": 3,
+        "role": "手册成文"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「配置+清单 → 时间线 → 手册成文」汇总。不下最终根因，缺失日志与敏感信息标注待确认。"
+  },
+  {
+    "id": "data-quality",
+    "name": "数据质量组",
+    "members": [
+      {
+        "expert": "data-validator",
+        "phase": 1,
+        "role": "合法性校验"
+      },
+      {
+        "expert": "schema-designer",
+        "phase": 1,
+        "role": "结构设计"
+      },
+      {
+        "expert": "data-lineage",
+        "phase": 2,
+        "role": "血缘梳理"
+      },
+      {
+        "expert": "data-profiler",
+        "phase": 3,
+        "role": "质量画像"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「校验 + 结构 → 血缘 → 画像」汇总。不改动原始数据，断点与缺项如实标注。"
+  },
+  {
+    "id": "office-kit",
+    "name": "办公效率组",
+    "members": [
+      {
+        "expert": "form-filler",
+        "phase": 1,
+        "role": "表单填写"
+      },
+      {
+        "expert": "minutes-to-task",
+        "phase": 1,
+        "role": "纪要转任务"
+      },
+      {
+        "expert": "template-builder",
+        "phase": 2,
+        "role": "模板沉淀"
+      },
+      {
+        "expert": "proofreader",
+        "phase": 3,
+        "role": "终校"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「填写 + 转任务 → 模板沉淀 → 终校」汇总。原文没有的信息写「未提及/未填」，不补写。"
+  },
+  {
+    "id": "teaching-kit",
+    "name": "教学备课组",
+    "members": [
+      {
+        "expert": "course-outline",
+        "phase": 1,
+        "role": "课程大纲"
+      },
+      {
+        "expert": "essay-reviewer",
+        "phase": 2,
+        "role": "范文评改"
+      },
+      {
+        "expert": "quiz-maker",
+        "phase": 2,
+        "role": "自测题"
+      },
+      {
+        "expert": "language-coach",
+        "phase": 3,
+        "role": "表达陪练"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「大纲 → 评改 + 出题 → 陪练」汇总。不超纲、不代写，答案与依据指向材料。"
+  },
+  {
+    "id": "life-events",
+    "name": "生活筹备组",
+    "members": [
+      {
+        "expert": "event-planner",
+        "phase": 1,
+        "role": "活动流程"
+      },
+      {
+        "expert": "moving-checklist",
+        "phase": 1,
+        "role": "搬家清单"
+      },
+      {
+        "expert": "gift-idea",
+        "phase": 1,
+        "role": "礼物候选"
+      },
+      {
+        "expert": "checklist-builder",
+        "phase": 2,
+        "role": "清单整合"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「多场景筹备 → 清单整合」汇总。不预订、不报价、不联网核库存，需外部确认的逐条标注。"
+  },
+  {
+    "id": "product-insight",
+    "name": "产品洞察组",
+    "members": [
+      {
+        "expert": "user-persona",
+        "phase": 1,
+        "role": "用户画像"
+      },
+      {
+        "expert": "competitor-compare",
+        "phase": 1,
+        "role": "竞品对比"
+      },
+      {
+        "expert": "survey-designer",
+        "phase": 2,
+        "role": "问卷设计"
+      },
+      {
+        "expert": "requirements-analyst",
+        "phase": 3,
+        "role": "需求落地"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「画像 + 竞品 → 问卷 → 需求」汇总。不编造数据、不预测市场，缺项写「未提供」。"
+  },
+  {
+    "id": "decision-preflight",
+    "name": "决策预检组",
+    "members": [
+      {
+        "expert": "assumption-hunter",
+        "phase": 1,
+        "role": "隐含假设"
+      },
+      {
+        "expert": "premortem",
+        "phase": 1,
+        "role": "失败倒推"
+      },
+      {
+        "expert": "devil-advocate",
+        "phase": 2,
+        "role": "论证挑刺"
+      },
+      {
+        "expert": "tradeoff-analyst",
+        "phase": 3,
+        "role": "权衡矩阵"
+      }
+    ],
+    "phase_gate": true,
+    "aggregate": "按「假设 + 失败倒推 → 挑刺 → 权衡」汇总。不替决策者拍板，权重需用户确认，逐条对应论据位置。"
+  }
+]

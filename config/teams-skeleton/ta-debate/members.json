@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "ta-bull",
+        "phase": 1,
+        "role": "多头"
+    },
+    {
+        "expert": "ta-bear",
+        "phase": 1,
+        "role": "空头"
+    },
+    {
+        "expert": "ta-researchmgr",
+        "phase": 2,
+        "role": "裁决"
+    }
+]

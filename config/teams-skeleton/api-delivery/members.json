@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "api-designer",
+        "phase": 1,
+        "role": "接口契约"
+    },
+    {
+        "expert": "code-reviewer",
+        "phase": 2,
+        "role": "缺陷扫描"
+    },
+    {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试用例"
+    }
+]

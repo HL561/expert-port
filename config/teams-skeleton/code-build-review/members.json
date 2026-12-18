@@ -1,0 +1,27 @@
+[
+    {
+        "expert": "architect",
+        "phase": 1,
+        "role": "架构与接口"
+    },
+    {
+        "expert": "senior-dev",
+        "phase": 2,
+        "role": "根因定位"
+    },
+    {
+        "expert": "sql-reviewer",
+        "phase": 2,
+        "role": "SQL 层审查"
+    },
+    {
+        "expert": "code-reviewer",
+        "phase": 3,
+        "role": "缺陷扫描"
+    },
+    {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试设计"
+    }
+]

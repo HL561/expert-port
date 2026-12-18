@@ -1,0 +1,8 @@
+{
+    "expert_mode": "market-researcher",
+    "team_mode": true,
+    "team_default": "dev-review",
+    "member_timeout_sec": 600,
+    "max_parallel": 8,
+    "result_mode": "digest"
+}

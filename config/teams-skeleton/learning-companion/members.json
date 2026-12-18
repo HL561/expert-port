@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "study-planner",
+        "phase": 1,
+        "role": "排计划"
+    },
+    {
+        "expert": "tutor",
+        "phase": 2,
+        "role": "讲解"
+    },
+    {
+        "expert": "quiz-maker",
+        "phase": 3,
+        "role": "出题"
+    }
+]

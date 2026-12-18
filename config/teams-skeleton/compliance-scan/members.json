@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "contract-reviewer",
+        "phase": 1,
+        "role": "合同风险"
+    },
+    {
+        "expert": "privacy-checker",
+        "phase": 1,
+        "role": "隐私风险"
+    },
+    {
+        "expert": "ip-checker",
+        "phase": 1,
+        "role": "IP 风险"
+    },
+    {
+        "expert": "compliance",
+        "phase": 2,
+        "role": "红线判定"
+    }
+]

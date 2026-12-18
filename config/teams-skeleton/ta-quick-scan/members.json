@@ -1,0 +1,42 @@
+[
+    {
+        "expert": "ta-market",
+        "phase": 1,
+        "role": "技术面"
+    },
+    {
+        "expert": "ta-news",
+        "phase": 1,
+        "role": "新闻宏观"
+    },
+    {
+        "expert": "ta-social",
+        "phase": 1,
+        "role": "情绪面"
+    },
+    {
+        "expert": "ta-fundamentals",
+        "phase": 1,
+        "role": "基本面"
+    },
+    {
+        "expert": "ta-macro",
+        "phase": 1,
+        "role": "板块"
+    },
+    {
+        "expert": "ta-smartmoney",
+        "phase": 1,
+        "role": "主力资金"
+    },
+    {
+        "expert": "ta-volprice",
+        "phase": 1,
+        "role": "量价"
+    },
+    {
+        "expert": "ta-researchmgr",
+        "phase": 2,
+        "role": "综合裁决"
+    }
+]

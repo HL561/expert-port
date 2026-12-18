@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "assumption-hunter",
+        "phase": 1,
+        "role": "隐含假设"
+    },
+    {
+        "expert": "premortem",
+        "phase": 1,
+        "role": "失败倒推"
+    },
+    {
+        "expert": "devil-advocate",
+        "phase": 2,
+        "role": "论证挑刺"
+    },
+    {
+        "expert": "tradeoff-analyst",
+        "phase": 3,
+        "role": "权衡矩阵"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "code-explainer",
+        "phase": 1,
+        "role": "讲流程"
+    },
+    {
+        "expert": "log-triage",
+        "phase": 1,
+        "role": "日志线索"
+    },
+    {
+        "expert": "code-reviewer",
+        "phase": 2,
+        "role": "缺陷扫描"
+    },
+    {
+        "expert": "test-engineer",
+        "phase": 3,
+        "role": "测试设计"
+    }
+]

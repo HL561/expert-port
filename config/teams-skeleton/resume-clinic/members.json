@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "resume-reviewer",
+        "phase": 1,
+        "role": "简历诊断"
+    },
+    {
+        "expert": "requirements-analyst",
+        "phase": 1,
+        "role": "岗位拆解"
+    },
+    {
+        "expert": "copywriter",
+        "phase": 2,
+        "role": "文案优化"
+    },
+    {
+        "expert": "proofreader",
+        "phase": 3,
+        "role": "终校"
+    }
+]

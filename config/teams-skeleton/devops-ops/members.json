@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "config-reviewer",
+        "phase": 1,
+        "role": "配置审查"
+    },
+    {
+        "expert": "deployment-checklist",
+        "phase": 1,
+        "role": "部署清单"
+    },
+    {
+        "expert": "incident-timeline",
+        "phase": 2,
+        "role": "故障时间线"
+    },
+    {
+        "expert": "tech-writer",
+        "phase": 3,
+        "role": "手册成文"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "data-validator",
+        "phase": 1,
+        "role": "合法性校验"
+    },
+    {
+        "expert": "schema-designer",
+        "phase": 1,
+        "role": "结构设计"
+    },
+    {
+        "expert": "data-lineage",
+        "phase": 2,
+        "role": "血缘梳理"
+    },
+    {
+        "expert": "data-profiler",
+        "phase": 3,
+        "role": "质量画像"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "course-outline",
+        "phase": 1,
+        "role": "课程大纲"
+    },
+    {
+        "expert": "essay-reviewer",
+        "phase": 2,
+        "role": "范文评改"
+    },
+    {
+        "expert": "quiz-maker",
+        "phase": 2,
+        "role": "自测题"
+    },
+    {
+        "expert": "language-coach",
+        "phase": 3,
+        "role": "表达陪练"
+    }
+]

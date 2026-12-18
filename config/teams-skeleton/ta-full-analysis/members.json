@@ -1,0 +1,77 @@
+[
+    {
+        "expert": "ta-market",
+        "phase": 1,
+        "role": "技术面"
+    },
+    {
+        "expert": "ta-news",
+        "phase": 1,
+        "role": "新闻宏观"
+    },
+    {
+        "expert": "ta-social",
+        "phase": 1,
+        "role": "情绪面"
+    },
+    {
+        "expert": "ta-fundamentals",
+        "phase": 1,
+        "role": "基本面"
+    },
+    {
+        "expert": "ta-macro",
+        "phase": 1,
+        "role": "板块"
+    },
+    {
+        "expert": "ta-smartmoney",
+        "phase": 1,
+        "role": "主力资金"
+    },
+    {
+        "expert": "ta-volprice",
+        "phase": 1,
+        "role": "量价"
+    },
+    {
+        "expert": "ta-bull",
+        "phase": 2,
+        "role": "多头"
+    },
+    {
+        "expert": "ta-bear",
+        "phase": 2,
+        "role": "空头"
+    },
+    {
+        "expert": "ta-researchmgr",
+        "phase": 3,
+        "role": "投研裁决"
+    },
+    {
+        "expert": "ta-trader",
+        "phase": 4,
+        "role": "交易方案"
+    },
+    {
+        "expert": "ta-risk-aggressive",
+        "phase": 5,
+        "role": "激进风控"
+    },
+    {
+        "expert": "ta-risk-conservative",
+        "phase": 5,
+        "role": "保守风控"
+    },
+    {
+        "expert": "ta-risk-neutral",
+        "phase": 5,
+        "role": "中性风控"
+    },
+    {
+        "expert": "ta-risk-judge",
+        "phase": 6,
+        "role": "风控审核"
+    }
+]

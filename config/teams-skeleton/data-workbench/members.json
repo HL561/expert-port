@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "data-profiler",
+        "phase": 1,
+        "role": "数据画像"
+    },
+    {
+        "expert": "data-cleaner",
+        "phase": 2,
+        "role": "清洗规则"
+    },
+    {
+        "expert": "excel-formula",
+        "phase": 3,
+        "role": "公式实现"
+    },
+    {
+        "expert": "viz-designer",
+        "phase": 4,
+        "role": "可视化"
+    }
+]

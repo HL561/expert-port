@@ -1,0 +1,23 @@
+# 编译产物（可重新编译，不入库）
+*.exe
+*.o
+*.ppu
+*.a
+*.or
+*.res
+build.log
+lib/
+
+# 运行时数据（含用户数据与加密的 API Key，不入库）
+.wzxp/
+logs/
+demo/.wzxp/
+demo/logs/
+demo/expertdemo.json
+
+# 开发临时文件与备份
+backup/
+demo/WORK/
+_*.py
+*.bak
+*.tmp

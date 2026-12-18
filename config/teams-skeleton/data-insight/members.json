@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "data-profiler",
+        "phase": 1,
+        "role": "数据画像"
+    },
+    {
+        "expert": "stat-analyst",
+        "phase": 2,
+        "role": "统计推断"
+    },
+    {
+        "expert": "viz-designer",
+        "phase": 2,
+        "role": "可视化设计"
+    },
+    {
+        "expert": "report-synthesizer",
+        "phase": 3,
+        "role": "结论成稿"
+    }
+]

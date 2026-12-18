@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "research-planner",
+        "phase": 1,
+        "role": "问题拆解"
+    },
+    {
+        "expert": "market-researcher",
+        "phase": 2,
+        "role": "数据梳理"
+    },
+    {
+        "expert": "evidence-checker",
+        "phase": 2,
+        "role": "证据核查"
+    },
+    {
+        "expert": "report-synthesizer",
+        "phase": 3,
+        "role": "报告成稿"
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "finance-auditor",
+        "phase": 1,
+        "role": "财务视角"
+    },
+    {
+        "expert": "risk-analyst",
+        "phase": 1,
+        "role": "风险视角"
+    },
+    {
+        "expert": "compliance",
+        "phase": 1,
+        "role": "合规视角"
+    }
+]

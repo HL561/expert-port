@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "code-reviewer",
+        "phase": 1,
+        "role": "缺陷扫描"
+    },
+    {
+        "expert": "senior-dev",
+        "phase": 1,
+        "role": "根因分析"
+    },
+    {
+        "expert": "tech-writer",
+        "phase": 2,
+        "role": "文档整理"
+    }
+]

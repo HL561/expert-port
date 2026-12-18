@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "health-recorder",
+        "phase": 1,
+        "role": "就诊时间线"
+    },
+    {
+        "expert": "medication-organizer",
+        "phase": 1,
+        "role": "用药清单"
+    },
+    {
+        "expert": "summarizer",
+        "phase": 2,
+        "role": "档案摘要"
+    }
+]

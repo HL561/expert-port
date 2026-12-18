@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "user-persona",
+        "phase": 1,
+        "role": "用户画像"
+    },
+    {
+        "expert": "competitor-compare",
+        "phase": 1,
+        "role": "竞品对比"
+    },
+    {
+        "expert": "survey-designer",
+        "phase": 2,
+        "role": "问卷设计"
+    },
+    {
+        "expert": "requirements-analyst",
+        "phase": 3,
+        "role": "需求落地"
+    }
+]

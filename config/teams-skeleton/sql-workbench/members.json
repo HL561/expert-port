@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "sql-query-writer",
+        "phase": 1,
+        "role": "写查询"
+    },
+    {
+        "expert": "sql-reviewer",
+        "phase": 2,
+        "role": "计划审查"
+    },
+    {
+        "expert": "metric-definer",
+        "phase": 2,
+        "role": "口径核对"
+    }
+]

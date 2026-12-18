@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "expense-categorizer",
+        "phase": 1,
+        "role": "支出归类"
+    },
+    {
+        "expert": "tax-organizer",
+        "phase": 1,
+        "role": "票据归集"
+    },
+    {
+        "expert": "budget-planner",
+        "phase": 2,
+        "role": "预算结构"
+    }
+]

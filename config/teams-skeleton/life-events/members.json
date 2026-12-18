@@ -1,0 +1,22 @@
+[
+    {
+        "expert": "event-planner",
+        "phase": 1,
+        "role": "活动流程"
+    },
+    {
+        "expert": "moving-checklist",
+        "phase": 1,
+        "role": "搬家清单"
+    },
+    {
+        "expert": "gift-idea",
+        "phase": 1,
+        "role": "礼物候选"
+    },
+    {
+        "expert": "checklist-builder",
+        "phase": 2,
+        "role": "清单整合"
+    }
+]

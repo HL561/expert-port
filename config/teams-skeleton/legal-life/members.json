@@ -1,0 +1,17 @@
+[
+    {
+        "expert": "lease-reviewer",
+        "phase": 1,
+        "role": "租赁风险"
+    },
+    {
+        "expert": "labor-rights",
+        "phase": 1,
+        "role": "劳动权益"
+    },
+    {
+        "expert": "contract-reviewer",
+        "phase": 2,
+        "role": "条款复核"
+    }
+]
